@@ -2,6 +2,8 @@
 
 A Windows 11 desktop app for choosing which connected monitors to use. Select any combination of screens and click **Apply selection**. For example, turn on 1 and 3 and leave 2 off to extend your desktop across just those two screens.
 
+[Download the desktop shortcut icon (.ico)](https://raw.githubusercontent.com/AKralani/SwitchDisplay/main/assets/Monitors.ico)
+
 ## Build and run
 
 Use 64-bit Windows with the .NET Framework 4.x compiler and WPF installed. No NuGet packages are needed. From PowerShell in the project folder, run
